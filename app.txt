@@ -1,2 +1,6 @@
 DevOps Internship - Task 1
 This project demonstrates Git branching and merge conflict resolution.
+
+Second Branch
+DevOps Internship - Task 1
+Feature 1: Added login functionality description.
