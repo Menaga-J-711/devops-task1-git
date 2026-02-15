@@ -1,0 +1,2 @@
+DevOps Internship - Task 1
+This project demonstrates Git branching and merge conflict resolution.
